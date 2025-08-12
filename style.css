@@ -1,0 +1,109 @@
+*{
+    margin: 0; padding: 0;
+    box-sizing: 0;
+}
+        body {
+            font-family: Arial, sans-serif;
+            background-image: url(https://www.nicepng.com/png/full/727-7274401_contact-form-png.png);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+        }
+
+        .container {
+            background: #fff;
+            padding: 4rem 4rem ;
+            border-radius: 1rem;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+            width: 20%;
+
+        }
+
+        h2 {
+            text-align: center;
+            margin-bottom: 15px;
+        }
+
+        label {
+            font-weight: bold;
+            display: block;
+            margin-top: 10px;
+        }
+
+        input, textarea {
+            width: 100%;
+            padding: 8px;
+            margin-top: 5px;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+        }
+
+        textarea {
+            resize: vertical;
+        }
+
+        .error {
+            color: red;
+            font-size: 1rem;
+        }
+
+        .success {
+            color: green;
+            text-align: center;
+            margin-top: 15px;
+        }
+
+        button {
+            margin-top: 15px;
+            width: 100%;
+            padding: 10px;
+            border: none;
+            background: #28a745;
+            color: white;
+            font-size: 1em;
+            border-radius: 4px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background: #218838;
+        }
+   
+
+ /* media quiries */
+
+/* For tablets and small laptops */
+@media (max-width: 768px) {
+    .container {
+        width: 80%;
+        padding: 15px 20px;
+    }
+    h2 {
+        font-size: 1.5rem;
+    }
+}
+
+/* For mobile screens */
+@media (max-width: 480px) {
+    body {
+        padding: 2rem;
+        height: 90vh; 
+    }
+    .container {
+        width: 100%;
+        padding: 15px;
+        box-shadow: none; 
+        border-radius: 0;
+    }
+    h2 {
+        font-size: 1.3rem;
+    }
+    input, textarea {
+        font-size: 0.95rem;
+    }
+    button {
+        font-size: 0.95rem;
+        padding: 8px;
+    }
+}
